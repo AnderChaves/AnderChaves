@@ -1,4 +1,7 @@
-### Hi there 👋
+### Olá 👋
+
+- Analista de Dados
+- Aprofundando meus estudos em Análise e Ciência de Dados
 
 <!--
 **AnderChaves/AnderChaves** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
