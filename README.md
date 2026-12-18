@@ -6,4 +6,4 @@ Analista de Dados / BI com atuação nos setores imobiliário e de agronegócio,
 
 **Formação:** Estatística — UNICAMP (conclusão em dez/2026) · Análise e Desenvolvimento de Sistemas — UNINTER
 
-📍 Campinas, SP · [LinkedIn](https://www.linkedin.com/in/anderson-chaves-860260231)
+📍 Campinas, SP
